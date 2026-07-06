@@ -1,0 +1,78 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+      <title>G&amp;G Academy</title>
+      <meta name="description" content="G&amp;G Academy offers premium tutoring for the French Baccalaureate, featuring a modern, visually engaging website that highlights academic excellence and trust." />
+      <meta name="robots" content="noindex, nofollow" />
+      <link rel="icon" type="image/png" href="/favicon.png" />
+      <link rel="apple-touch-icon" href="/favicon.png" />
+      <style>
+        html, body { height: 100%; margin: 0; }
+        #root { height: 100%; }
+
+        #app-loader {
+          position: fixed;
+          inset: 0;
+          z-index: 9999;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 20px;
+          background: #FFFFFF;
+          transition: opacity 0.4s ease;
+        }
+        #app-loader.fade-out {
+          opacity: 0;
+          pointer-events: none;
+        }
+        #app-loader .loader-logo {
+          width: 88px;
+          height: 88px;
+          border-radius: 50%;
+          object-fit: cover;
+          display: block;
+          animation: gg-spin 1.4s linear infinite;
+        }
+        #app-loader .loader-text {
+          font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+          font-size: 15px;
+          font-weight: 600;
+          color: #3559C3;
+          letter-spacing: 0.04em;
+        }
+        @keyframes gg-spin {
+          to { transform: rotate(360deg); }
+        }
+      </style>
+      
+      <script type="module" crossorigin src="/assets/index-BJkwY7u5.js"></script>
+      <link rel="stylesheet" crossorigin href="/assets/index-DrypJ0ag.css">
+    </head>
+
+    <body>
+      
+      <div id="app-loader">
+        <img class="loader-logo" src="/favicon.png" alt="G&amp;G Academy" />
+        <div class="loader-text">Chargement...</div>
+      </div>
+      <div id="root"></div>
+      <script>
+        window.addEventListener('DOMContentLoaded', function () {
+          var hide = function () {
+            var loader = document.getElementById('app-loader');
+            if (!loader) return;
+            loader.classList.add('fade-out');
+            setTimeout(function () { loader.remove(); }, 400);
+          };
+          setTimeout(hide, 600);
+        });
+      </script>
+      
+    </body>
+  </html>
+  
